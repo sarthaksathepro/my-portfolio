@@ -17,7 +17,7 @@ body {
     line-height: 1.6;
 }
 
-/* Header */
+/* header */
 header {
     padding: 22px 0;
     display: flex;
@@ -49,7 +49,7 @@ nav a:hover {
     text-decoration: underline;
 }
 
-/* Common section style */
+/* common section  chi style */
 section {
     padding: 38px 0;
     border-bottom: 1px solid #c9c0b7;
@@ -70,7 +70,7 @@ p {
     max-width: 650px;
 }
 
-/* Home section */
+/* Home section chi style */
 #home {
     min-height: 390px;
     display: flex;
@@ -111,7 +111,7 @@ p {
     border-radius: 150px 8px 8px 8px;
 }
 
-/* About and skills */
+/* about and my skills */
 #about p {
     max-width: 650px;
 }
@@ -130,6 +130,14 @@ p {
     padding: 10px 20px;
     min-width: 125px;
     text-align: center;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+#skills li:hover {
+    background-color: #171717;
+    color: #fbf4ec;
+    border-color: #171717;
 }
 
 /* Projects */
